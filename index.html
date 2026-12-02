@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Padmasri A | Aspiring Software Developer</title>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+<style>
+:root{--purple:#7c3aed;--blue:#3b82f6;--pink:#ec4899;--cyan:#06b6d4;--orange:#f97316;--text:#fff;--muted:#e2e0ff}
+*{margin:0;padding:0;box-sizing:border-box}html{scroll-behavior:smooth}
+body{font-family:'Plus Jakarta Sans',sans-serif;color:var(--text);line-height:1.6;overflow-x:hidden;background:#05060f}
+a{text-decoration:none;color:inherit}.container{max-width:1100px;margin:auto;padding:0 22px}
+.section{padding:90px 0;position:relative;background-size:cover!important;background-position:center!important;background-attachment:fixed}
+.section::before{content:"";position:absolute;inset:0;background:rgba(5,6,20,.82);z-index:0}
+.container,.hero-content{position:relative;z-index:2}
+.section-tag{color:#fde68a;font-weight:800;letter-spacing:2px;text-transform:uppercase;font-size:13px;background:rgba(0,0,0,.35);padding:6px 14px;border-radius:100px;display:inline-block}
+.section-title{font-size:clamp(28px,5vw,44px);margin:14px 0 36px;text-shadow:0 4px 20px rgba(0,0,0,.6)}
+.section-title span{background:linear-gradient(90deg,#facc15,#f472b6,#a78bfa,#22d3ee);-webkit-background-clip:text;-webkit-text-fill-color:transparent}
+.glass{background:rgba(255,255,255,.12);backdrop-filter:blur(18px);border:1px solid rgba(255,255,255,.35);border-radius:24px;box-shadow:0 20px 50px rgba(0,0,0,.35)}
+.reveal{opacity:0;transform:translateY(28px);transition:.7s}.reveal.visible{opacity:1;transform:none}
+
+/* NAV */
+.navbar{position:fixed;top:0;left:0;right:0;z-index:100;display:flex;justify-content:space-between;align-items:center;padding:14px 5%;background:rgba(0,0,0,.65);backdrop-filter:blur(15px)}
+.logo{font-size:26px;font-weight:800}.logo span{color:#f472b6}
+.nav-links{display:flex;gap:22px}.nav-links a{font-size:14px;font-weight:600;color:#ddd}.nav-links a:hover,.nav-links a.active{color:#facc15}
+.hamburger{display:none;background:none;border:0;color:#fff;font-size:24px;cursor:pointer}
+
+/* HERO - Coding Image */
+.hero{min-height:100vh;display:flex;align-items:center;justify-content:center;text-align:center;padding:120px 20px 80px;background:url('https://images.unsplash.com/photo-1461749280684-dccba630e2f6?w=1600&q=80') center/cover;position:relative}
+.hero::before{content:"";position:absolute;inset:0;background:linear-gradient(135deg,rgba(124,58,237,.85),rgba(59,130,246,.75),rgba(236,72,153,.65))}
+.hero-content{max-width:850px}
+.hero-badge{display:inline-block;padding:8px 18px;border-radius:100px;background:rgba(255,255,255,.22);border:1px solid #fff;font-weight:700;font-size:13px}
+.hello{margin-top:18px;font-weight:700;letter-spacing:1px;color:#fef08a}
+.hero h1{font-size:clamp(42px,8vw,78px;line-height:1;font-weight:800;letter-spacing:-1px;margin:8px 0;text-shadow:0 5px 30px rgba(0,0,0,.5)}
+.hero h1 span{color:#facc15}
+.hero h2{font-size:clamp(20px,3.5vw,30px);min-height:40px;color:#fff}
+.cursor{color:#facc15;animation:blink 1s infinite}@keyframes blink{50%{opacity:0}}
+.hero-desc{max-width:620px;margin:16px auto 28px;color:#f1f0ff;font-weight:500}
+.btn-primary{background:linear-gradient(90deg,#f59e0b,#ec4899,#8b5cf6);padding:14px 28px;border-radius:100px;font-weight:800;box-shadow:0 10px 30px rgba(0,0,0,.4);display:inline-block;transition:.3s}
+.btn-ghost{padding:14px 28px;border-radius:100px;border:2px solid #fff;background:rgba(255,255,255,.15);font-weight:800;display:inline-block;transition:.3s}
+.btn-primary:hover,.btn-ghost:hover{transform:translateY(-3px) scale(1.02)}
+.hero-btns{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
+.hero-stats{display:flex;gap:16px;justify-content:center;margin-top:42px;flex-wrap:wrap}
+.hero-stats div{background:rgba(0,0,0,.35);border:1px solid rgba(255,255,255,.4);border-radius:18px;padding:14px 24px;display:flex;flex-direction:column;backdrop-filter:blur(10px)}
+.hero-stats strong{font-size:26px;color:#facc15}.hero-stats span{font-size:12px}
+
+/* ABOUT - Laptop / Tech Image */
+.about-section{background-image:url('https://images.unsplash.com/photo-1517694712202-14dd9538aa97?w=1600&q=80')}
+.about-card{display:flex;gap:30px;padding:36px}
+.about-left{text-align:center;min-width:180px}
+.initial-circle{width:110px;height:110px;border-radius:50%;background:linear-gradient(135deg,#f59e0b,#ec4899,#8b5cf6);display:flex;align-items:center;justify-content:center;font-size:34px;font-weight:800;margin:auto;box-shadow:0 0 40px #ec4899;border:3px solid #fff}
+.about-name{font-weight:800;margin-top:14px}.about-role{color:#fde68a;font-size:14px}
+.about-right p{margin-bottom:14px;color:#fff}
+.about-chips{display:flex;gap:10px;flex-wrap:wrap}.about-chips span{background:rgba(0,0,0,.4);padding:7px 12px;border-radius:100px;font-size:13px;border:1px solid rgba(255,255,255,.3)}
+
+/* EDUCATION - Library / Study */
+.edu-section{background-image:url('https://images.unsplash.com/photo-1522202176988-66273c2fd55f?w=1600&q=80')}
+.timeline{max-width:700px;margin:auto;padding-left:30px;border-left:3px solid #facc15;position:relative}
+.timeline-item{position:relative;margin-bottom:26px}
+.timeline-dot{position:absolute;left:-41px;top:24px;width:18px;height:18px;border-radius:50%;background:#facc15;box-shadow:0 0 0 6px rgba(250,204,21,.3),0 0 20px #facc15}
+.timeline-card{padding:26px}.year{color:#fde68a;font-weight:800}.timeline-card h3{margin:8px 0 4px}.college{color:#fde68a;font-weight:700}
+.cgpa-badge{margin-top:14px;display:inline-block;padding:8px 16px;border-radius:100px;background:linear-gradient(90deg,#f59e0b,#ec4899);font-weight:700}.cgpa-badge strong{font-size:22px}
+
+/* SKILLS - Code Closeup */
+.skills-section{background-image:url('https://images.unsplash.com/photo-1555066931-4365d14bab8c?w=1600&q=80')}
+.skills-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.skill-card{background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.35);border-radius:20px;padding:24px;transition:.3s;backdrop-filter:blur(12px)}
+.skill-card:hover{transform:translateY(-6px) rotate(-1deg);border-color:#facc15;box-shadow:0 16px 40px rgba(236,72,153,.4)}
+.skill-card.wide{grid-column:span 2}
+.skill-icon{width:52px;height:52px;border-radius:14px;background:linear-gradient(135deg,#06b6d4,#7c3aed,#ec4899);display:flex;align-items:center;justify-content:center;font-weight:800;font-size:18px;margin-bottom:14px;box-shadow:0 8px 20px rgba(0,0,0,.3)}
+.skill-card p{color:#e9e5ff;font-size:14px;margin:6px 0 14px}
+.skill-bar{height:7px;background:rgba(255,255,255,.25);border-radius:100px;overflow:hidden}.skill-bar span{display:block;height:100%;background:linear-gradient(90deg,#facc15,#f472b6,#22d3ee);border-radius:100px}
+.tags{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}.tags span{background:rgba(0,0,0,.4);padding:5px 11px;border-radius:100px;font-size:12px;border:1px solid rgba(255,255,255,.3)}
+
+/* PROJECTS - Tech Workspace */
+.projects-section{background-image:url('https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=1600&q=80')}
+.projects-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.project-card{border-radius:24px;padding:28px;border:1px solid rgba(255,255,255,.35);transition:.3s;overflow:hidden}
+.project-card.p1{background:linear-gradient(135deg,rgba(249,115,22,.85),rgba(236,72,153,.85))}
+.project-card.p2{background:linear-gradient(135deg,rgba(6,182,212,.85),rgba(124,58,237,.85))}
+.project-card:hover{transform:translateY(-6px) scale(1.01);box-shadow:0 20px 45px rgba(0,0,0,.5)}
+.proj-icon{font-size:44px}.proj-cat{font-size:12px;letter-spacing:1px;color:#fef08a;text-transform:uppercase;font-weight:800}.project-card h3{font-size:22px;margin:10px 0 8px}.project-card p{font-size:14px}
+.proj-link{display:inline-block;margin-top:18px;font-weight:800;background:#fff;color:#111;padding:9px 18px;border-radius:100px}
+.note{font-size:13px;margin-top:16px;text-align:center;background:rgba(0,0,0,.4);padding:10px;border-radius:12px}
+
+/* ACHIEVEMENTS - Trophy / Stage */
+.achieve-section{background-image:url('https://images.unsplash.com/photo-1567427017947-545c5f8d16ad?w=1600&q=80')}
+.achieve-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.achieve-card{padding:28px;text-align:center;transition:.3s}.achieve-card:hover{transform:translateY(-6px)}
+.trophy{font-size:48px}.achieve-card h3{margin:12px 0 4px}.ach-college{color:#fde68a;font-weight:800}.achieve-card p:last-of-type{color:#e9e5ff;font-size:14px;margin:8px 0 16px}
+.ach-badge{background:#facc15;color:#111;padding:7px 16px;border-radius:100px;font-size:12px;font-weight:800}
+
+/* CONTACT - Neon City Tech */
+.contact-section{background-image:url('https://images.unsplash.com/photo-1531297484001-80022131f5a1?w=1600&q=80');text-align:center}
+.contact-card{max-width:700px;margin:auto;padding:36px}.contact-card p{margin-bottom:24px}
+.contact-btns{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
+footer{background:#02030a;padding:34px 20px;text-align:center;position:relative}
+.footer-links{display:flex;gap:20px;justify-content:center;margin-top:10px}.footer-links a{color:#fde68a;font-weight:700}
+#topBtn{position:fixed;right:20px;bottom:20px;width:48px;height:48px;border-radius:50%;border:0;background:linear-gradient(135deg,#f59e0b,#ec4899);color:#fff;font-size:20px;cursor:pointer;display:none;z-index:99;box-shadow:0 10px 25px rgba(236,72,153,.5)}
+@media(max-width:768px){
+.nav-links{position:fixed;top:62px;left:0;right:0;background:#0a0e24;flex-direction:column;padding:20px;text-align:center;display:none}.nav-links.show{display:flex}.hamburger{display:block}
+.about-card{flex-direction:column;text-align:center}.about-chips{justify-content:center}
+.skills-grid{grid-template-columns:1fr}.skill-card.wide{grid-column:span 1}
+.projects-grid,.achieve-grid{grid-template-columns:1fr}.section{padding:65px 0;background-attachment:scroll!important}
+}
+</style>
+</head>
+<body>
+
+<nav class="navbar">
+  <a href="#home" class="logo">P<span>A</span> • PADMASRI</a>
+  <div class="nav-links" id="navLinks">
+    <a href="#home" class="active">Home</a><a href="#about">About</a><a href="#education">Education</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#achievements">Achievements</a><a href="#contact">Contact</a>
+  </div>
+  <button class="hamburger" id="hamburger">☰</button>
+</nav>
+
+<header id="home" class="hero">
+  <div class="hero-content">
+    <span class="hero-badge">✦ Available for Internships • B.Tech IT 2029</span>
+    <p class="hello">Hello, I'm</p>
+    <h1>PADMASRI <span>A</span></h1>
+    <h2><span id="typing"></span><span class="cursor">|</span></h2>
+    <p class="hero-desc">Second-year B.Tech IT student building practical solutions, learning with curiosity, and growing into a skilled software developer.</p>
+    <div class="hero-btns"><a href="#projects" class="btn-primary">View My Work →</a><a href="#contact" class="btn-ghost">Get In Touch</a></div>
+    <div class="hero-stats"><div><strong>9.48</strong><span>CGPA</span></div><div><strong>02</strong><span>Projects</span></div><div><strong>02</strong><span>Paper Presentations</span></div></div>
+  </div>
+</header>
+
+<section id="about" class="section about-section"><div class="container reveal"><span class="section-tag">01 — About Me</span><h2 class="section-title">Turning Curiosity Into <span>Code.</span></h2><div class="about-card glass"><div class="about-left"><div class="initial-circle">PA</div><p class="about-name">Padmasri A</p><p class="about-role">Aspiring Software Developer</p></div><div class="about-right"><p>I am Padmasri, a second-year B.Tech Information Technology student passionate about software development, problem-solving, and exploring emerging technologies. I enjoy learning new concepts, developing practical solutions, and continuously improving my technical skills.</p><p>I aspire to build innovative applications and grow as a skilled software developer.</p><div class="about-chips"><span>📍 Tamil Nadu, India</span><span>🎓 Karpagam College of Engineering</span><span>💻 B.Tech IT • 2029</span></div></div></div></div></section>
+
+<section id="education" class="section edu-section"><div class="container reveal"><span class="section-tag">02 — Education</span><h2 class="section-title">My <span>Journey</span></h2><div class="timeline"><div class="timeline-item"><div class="timeline-dot"></div><div class="timeline-card glass"><span class="year">2025 — 2029</span><h3>B.Tech - Information Technology</h3><p class="college">Karpagam College of Engineering</p><p>Second Year • Fourth Semester</p><div class="cgpa-badge">CGPA <strong>9.48</strong> / 10</div></div></div><div class="timeline-item"><div class="timeline-dot"></div><div class="timeline-card glass"><span class="year">Focus Areas</span><h3>Software Development & Problem Solving</h3><p>Building strong foundations in programming, data structures, web development and practical project building.</p></div></div></div></div></section>
+
+<section id="skills" class="section skills-section"><div class="container reveal"><span class="section-tag">03 — Skills</span><h2 class="section-title">What I <span>Work With</span></h2><div class="skills-grid"><div class="skill-card"><div class="skill-icon">C</div><h3>C</h3><p>Strong fundamentals, logic building & problem solving.</p><div class="skill-bar"><span style="width:90%"></span></div></div><div class="skill-card"><div class="skill-icon">C++</div><h3>C++</h3><p>OOP concepts, DSA practice & competitive coding.</p><div class="skill-bar"><span style="width:85%"></span></div></div><div class="skill-card"><div class="skill-icon">Py</div><h3>Python</h3><p>Clean code, automation & quick prototyping.</p><div class="skill-bar"><span style="width:88%"></span></div></div><div class="skill-card"><div class="skill-icon">Ja</div><h3>Java</h3><p>OOP, core Java & application development.</p><div class="skill-bar"><span style="width:80%"></span></div></div><div class="skill-card wide"><div class="skill-icon">🌐</div><h3>Web Development</h3><p>HTML, CSS & JavaScript — responsive, modern, user-friendly websites like this portfolio.</p><div class="skill-bar"><span style="width:86%"></span></div><div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div></div></div></div></section>
+
+<section id="projects" class="section projects-section"><div class="container reveal"><span class="section-tag">04 — Projects</span><h2 class="section-title">Selected <span>Projects</span></h2><div class="projects-grid"><article class="project-card p1"><div class="proj-icon">🍽️</div><span class="proj-cat">Web Application</span><h3>Hostel Mess Management System</h3><p>A practical system to manage hostel mess operations, menus and daily records in an organized way.</p><div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div><a href="#" class="proj-link">View on GitHub →</a></article><article class="project-card p2"><div class="proj-icon">🔍</div><span class="proj-cat">Campus Solution</span><h3>Campus Lost and Found</h3><p>A platform to help students report, search and recover lost items inside the campus easily.</p><div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div><a href="#" class="proj-link">View on GitHub →</a></article></div><p class="note">* GitHub links are placeholders. Add your real repo links when ready.</p></div></section>
+
+<section id="achievements" class="section achieve-section"><div class="container reveal"><span class="section-tag">05 — Achievements</span><h2 class="section-title">Proud <span>Moments</span></h2><div class="achieve-grid"><div class="achieve-card glass"><div class="trophy">🏆</div><h3>Paper Presentation</h3><p class="ach-college">Dhanalakshmi College</p><p>Presented a technical paper, strengthening research, presentation and communication skills.</p><span class="ach-badge">Paper Presentation</span></div><div class="achieve-card glass"><div class="trophy">📜</div><h3>Paper Presentation</h3><p class="ach-college">Adithya College</p><p>Presented a technical paper and gained experience in presenting ideas to a wider audience.</p><span class="ach-badge">Paper Presentation</span></div></div></div></section>
+
+<section id="contact" class="section contact-section"><div class="container reveal"><span class="section-tag">06 — Contact</span><h2 class="section-title">Let's Build Something <span>Great Together.</span></h2><div class="contact-card glass"><p>I'm open to internships, learning opportunities and collaborations. Feel free to reach out.</p><div class="contact-btns"><a href="mailto:padmasriashokan@gmail.com" class="btn-primary">✉️ padmasriashokan@gmail.com</a><a href="https://www.linkedin.com/in/padmasri-ashokan-052757379" target="_blank" class="btn-ghost">in LinkedIn Profile</a></div></div></div></section>
+
+<footer><p>© 2026 <strong>Padmasri A</strong> • Designed & Built with ♥</p><div class="footer-links"><a href="mailto:padmasriashokan@gmail.com">Email</a><a href="https://www.linkedin.com/in/padmasri-ashokan-052757379" target="_blank">LinkedIn</a></div><button id="topBtn">↑</button></footer>
+
+<script>
+const words=["Aspiring Software Developer","B.Tech IT Student","Problem Solver","Web Developer"];
+let wi=0,ci=0,del=false;const el=document.getElementById("typing");
+function type(){const w=words[wi];if(!del){ci++;if(ci===w.length){del=true;setTimeout(type,1600);return;}}else{ci--;if(ci===0){del=false;wi=(wi+1)%words.length;}}el.textContent=w.slice(0,ci);setTimeout(type,del?45:90);}type();
+const obs=new IntersectionObserver(e=>{e.forEach(x=>{if(x.isIntersecting)x.target.classList.add("visible")})},{threshold:.12});
+document.querySelectorAll(".reveal").forEach(e=>obs.observe(e));
+document.getElementById("hamburger").onclick=()=>document.getElementById("navLinks").classList.toggle("show");
+document.querySelectorAll(".nav-links a").forEach(a=>a.onclick=()=>document.getElementById("navLinks").classList.remove("show"));
+window.addEventListener("scroll",()=>{document.getElementById("topBtn").style.display=window.scrollY>600?"block":"none";});
+document.getElementById("topBtn").onclick=()=>window.scrollTo({top:0,behavior:"smooth"});
+</script>
+</body>
+</html>
